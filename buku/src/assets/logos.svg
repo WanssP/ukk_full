@@ -1,0 +1,43 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+ <!-- DESIGN 2: Gold & Navy Theme -->
+  <g id="design2">
+    <!-- Background Circle -->
+    <circle cx="600" cy="200" r="140" fill="#D4AF37" opacity="0.12"/>
+    
+    <!-- Main Circle -->
+    <circle cx="600" cy="200" r="110" fill="#1A3A52"/>
+    
+    <!-- Book Icon - Centered -->
+    <g transform="translate(600, 200)">
+      <!-- Left Page -->
+      <path d="M -30 -30 L -3 -30 L -3 30 L -30 30 Q -35 30, -35 25 L -35 -25 Q -35 -30, -30 -30 Z" 
+            fill="#D4AF37" opacity="0.95"/>
+      
+      <!-- Right Page -->
+      <path d="M 3 -30 L 30 -30 Q 35 -30, 35 -25 L 35 25 Q 35 30, 30 30 L 3 30 Z" 
+            fill="#D4AF37"/>
+      
+      <!-- Center Spine -->
+      <rect x="-3" y="-30" width="6" height="60" fill="#F0E6D2"/>
+      
+      <!-- Page Details Left -->
+      <line x1="-28" y1="-18" x2="-10" y2="-18" stroke="#1A3A52" stroke-width="2"/>
+      <line x1="-28" y1="-8" x2="-10" y2="-8" stroke="#1A3A52" stroke-width="2"/>
+      <line x1="-28" y1="2" x2="-10" y2="2" stroke="#1A3A52" stroke-width="2"/>
+      <line x1="-28" y1="12" x2="-10" y2="12" stroke="#1A3A52" stroke-width="2"/>
+      
+      <!-- Page Details Right -->
+      <line x1="10" y1="-18" x2="28" y2="-18" stroke="#1A3A52" stroke-width="2"/>
+      <line x1="10" y1="-8" x2="28" y2="-8" stroke="#1A3A52" stroke-width="2"/>
+      <line x1="10" y1="2" x2="28" y2="2" stroke="#1A3A52" stroke-width="2"/>
+      <line x1="10" y1="12" x2="28" y2="12" stroke="#1A3A52" stroke-width="2"/>
+    </g>
+    
+    <!-- Text -->
+    <text x="600" y="340" font-family="'Segoe UI', Arial, sans-serif" font-size="32" 
+          font-weight="700" fill="#1A3A52" text-anchor="middle" letter-spacing="0.5">
+      VokasiRead
+    </text>
+    <line x1="530" y1="355" x2="670" y2="355" stroke="#D4AF37" stroke-width="2.5" opacity="0.7"/>
+  </g>
+</svg>
